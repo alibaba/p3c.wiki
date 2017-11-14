@@ -22,7 +22,7 @@
 
 ### 4. 如何直接使用p3c-pmd,或在线扫描？
 
-   p3c规则是基于pmd规则上修改而来，可以直接参数pmd与jekins集成文档，将规则包换成p3c的包就可以，可[参考](http://blog.csdn.net/hwhua1986/article/details/48342745) . 另插件已在云效公有云产品中集成，[立即体验](https://rdc-test.aliyun.com/)！
+   p3c规则是基于pmd规则上修改而来，可以直接参考pmd与jekins集成文档，将规则包换成p3c的包就可以，可[参考](http://blog.csdn.net/hwhua1986/article/details/48342745) . 另插件已在云效公有云产品中集成，[立即体验](https://rdc-test.aliyun.com/)！
 
    另附不在idea下，直接使用p3c-pmd包本地扫描示例，需要先将p3c打成一个fat-jar包，然后用下面命令。
 ```
