@@ -21,11 +21,18 @@
 
 
 4. 如何直接使用p3c-pmd,或在线扫描？
-p3c规则是基于pmd规则上修改而来，可以直接参数pmd与jekins集成文档，将规则包换成p3c的包就可以，可[参考] (http://blog.csdn.net/hwhua1986/article/details/48342745) 。 另插件已在云效公有云产品中集成，[立即体验](https://rdc-test.aliyun.com/)！
-另附不在idea下，直接使用p3c-pmd包本地扫描示例，需要先将p3c打成一个fat-jar包，然后用下面命令。
+
+    p3c规则是基于pmd规则上修改而来，可以直接参数pmd与jekins集成文档，将规则包换成p3c的包就可以，可[参考](http://blog.csdn.net/hwhua1986/article/details/48342745) . 另插件已在云效公有云产品中集成，[立即体验](https://rdc-test.aliyun.com/)！
+
+     另附不在idea下，直接使用p3c-pmd包本地扫描示例，需要先将p3c打成一个fat-jar包，然后用下面命令。
+```
 java -cp p3c-pmd.jar net.sourceforge.pmd.PMD -d /usr/src -R rule/ali-comment.xml -f text
+```
 参数解释：
+
 -d 源码目录
+
 -R 指定规则，多个规则以,号分开
+
 -f 报告格式，text html等。
 
