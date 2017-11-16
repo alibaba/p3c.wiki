@@ -34,8 +34,8 @@ java -cp p3c-pmd.jar net.sourceforge.pmd.PMD -d /usr/src -R rule/ali-comment.xml
   * -f 报告格式，text html等。
 
 因为P3C插件是基于PMD规则开发，可以参考PMD规则与gradle，maven，sonar集成代码,参考
-[gradle集成](https://github.com/ajoberstar/gradle-plugins/tree/master/src/main/groovy/org/ajoberstar/gradle/pmd)
-[maven集成](https://github.com/apache/maven-plugins/tree/trunk/maven-pmd-plugin) 
+[gradle集成](https://github.com/ajoberstar/gradle-plugins/tree/master/src/main/groovy/org/ajoberstar/gradle/pmd),
+[maven集成](https://github.com/apache/maven-plugins/tree/trunk/maven-pmd-plugin),
 [sonar集成](https://github.com/SonarQubeCommunity/sonar-pmd)
 
 
