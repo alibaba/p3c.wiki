@@ -20,7 +20,7 @@
    * IDEA月eclipse类似，也是依赖p3c-pmd的实现同时实现了4条需要跨文件扫描的规则
 
 
-### 4. 如何直接使用p3c-pmd,或在线扫描？
+### 4. 如何直接使用p3c-pmd或集成在sonar或gradle或jekins及在线扫描？
 
    p3c规则是基于pmd规则上修改而来，可以直接参考pmd与jekins集成文档，将规则包换成p3c的包就可以，可[参考](http://blog.csdn.net/hwhua1986/article/details/48342745) . 另插件已在云效公有云产品中集成，[立即体验](https://rdc-test.aliyun.com/)！
 
@@ -32,4 +32,10 @@ java -cp p3c-pmd.jar net.sourceforge.pmd.PMD -d /usr/src -R rule/ali-comment.xml
   * -d 源码目录
   * -R 指定规则，多个规则以,号分开
   * -f 报告格式，text html等。
+
+因为P3C插件是基于PMD规则开发，可以参考PMD规则与gradle，maven，sonar集成代码,参考
+[gradle集成](https://github.com/ajoberstar/gradle-plugins/tree/master/src/main/groovy/org/ajoberstar/gradle/pmd)
+[maven集成](https://github.com/apache/maven-plugins/tree/trunk/maven-pmd-plugin) 
+[sonar集成](https://github.com/SonarQubeCommunity/sonar-pmd)
+
 
