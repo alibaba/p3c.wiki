@@ -17,7 +17,7 @@
 ### 3. eclipse-plugin、idea-plugin和p3c-pmd三个工程之间的关系
    * p3c-pmd提供大部分规则实现，基于PMD框架开发，所以如果想实现自己的规则，可以先看看PMD相关文档
    * eclipse-plugin依赖p3c-pmd的实现，并且实现了4条需要跨文件扫描的规则
-   * IDEA月eclipse类似，也是依赖p3c-pmd的实现同时实现了4条需要跨文件扫描的规则
+   * IDEA与eclipse类似，也是依赖p3c-pmd的实现同时实现了4条需要跨文件扫描的规则
 
 
 ### 4. 如何直接使用p3c-pmd或集成在sonar或gradle或jekins及在线扫描？
